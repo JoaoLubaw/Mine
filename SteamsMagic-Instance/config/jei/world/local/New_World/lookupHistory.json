@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"oritech:pulverizer_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"oritech:destroyer_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"oritech:promethium_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hyrule_terrors:rupee"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

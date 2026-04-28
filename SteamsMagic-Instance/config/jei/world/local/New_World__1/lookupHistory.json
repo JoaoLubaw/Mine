@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"companions:crystallized_blood_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"runes:arcane_stone"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

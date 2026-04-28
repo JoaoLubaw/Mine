@@ -1,0 +1,13 @@
+#716 natures_spirit:alpine_clearings
+#556 minecraft:beach
+#71D nomansland:cave_depths
+#6A1 nomansland:caves
+#3D6 minecraft:cold_ocean
+#677 natures_spirit:coniferous_covert
+#3E9 natures_spirit:fir_forest
+#6AF natures_spirit:heather_fields
+#3DC minecraft:plains
+#4C0 natures_spirit:prairie
+#73F nomansland:prairie
+#5FF minecraft:river
+#169 minecraft:taiga

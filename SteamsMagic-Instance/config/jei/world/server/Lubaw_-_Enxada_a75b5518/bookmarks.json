@@ -1,0 +1,4 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"moretool:galaxy_sword","components":{"minecraft:enchantments":{"levels":{"wan_ancient_beasts:hunter_mark":1}}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

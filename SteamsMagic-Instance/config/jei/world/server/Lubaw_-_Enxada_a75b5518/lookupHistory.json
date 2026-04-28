@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"waystones:warp_stone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"waystones:waystone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aquaculture:neptunium_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2:fluix_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"moretool:neo_galaxy_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"moretool:galaxy_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"moretool:buster_sword_ii"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"moretool:buster_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,14 @@
+[21:52:00] [INIT] KubeJS 2101.7.2-build.348; MC 2101 NeoForge
+[21:52:00] [INIT] Loaded plugins:
+[21:52:00] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[21:52:00] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[21:52:00] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[21:52:00] [INIT] - com.jesz.createdieselgenerators.compat.kubejs.CDGKubeJSPlugin
+[21:52:00] [INIT] - dev.bluephs.dgjs.DGJSPlugin
+[21:52:00] [INIT] - com.zulu.kubejsoritech.KubeJSOritechPlugin
+[21:52:00] [INIT] - dev.latvian.mods.kubejs.create.KubeJSCreatePlugin
+[21:52:01] [INFO] startup_scripts:main.js#2: Hello, World! (Loaded startup example script)
+[21:52:01] [INFO] Loaded script startup_scripts:main.js in 0.125 s
+[21:52:01] [INFO] Loaded 1/1 KubeJS startup scripts in 1.497 s with 0 errors and 0 warnings
+[21:52:01] [INFO] Validated 49 files in kubejs/assets/ in 16ms
+[21:52:01] [INFO] Validated 0 files in kubejs/data/ in 1ms
